@@ -1,4 +1,4 @@
-# Local Semantic Document Search (100% Local, Free)
+# Local Semantic Document Search
 
 A **fully local** semantic document search engine you can run on your laptop. No API keys, no paid services.
 
